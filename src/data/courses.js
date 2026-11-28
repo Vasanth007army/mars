@@ -1,0 +1,47 @@
+export const PREDEFINED_COURSES = [
+  { id: 'course-1', name: 'Full Stack Development', category: 'Web & Software', defaultDuration: '6 Months', code: 'FSD', isCustom: false },
+  { id: 'course-2', name: 'Python Programming', category: 'Programming', defaultDuration: '3 Months', code: 'PYT', isCustom: false },
+  { id: 'course-3', name: 'Java Programming', category: 'Programming', defaultDuration: '4 Months', code: 'JAV', isCustom: false },
+  { id: 'course-4', name: 'C Programming', category: 'Programming', defaultDuration: '2 Months', code: 'CPR', isCustom: false },
+  { id: 'course-5', name: 'C++ Programming', category: 'Programming', defaultDuration: '3 Months', code: 'CPP', isCustom: false },
+  { id: 'course-6', name: 'JavaScript', category: 'Web & Software', defaultDuration: '2 Months', code: 'JVS', isCustom: false },
+  { id: 'course-7', name: 'React JS', category: 'Web & Software', defaultDuration: '2 Months', code: 'RCT', isCustom: false },
+  { id: 'course-8', name: 'Node.js', category: 'Web & Software', defaultDuration: '2 Months', code: 'NOD', isCustom: false },
+  { id: 'course-9', name: 'Angular', category: 'Web & Software', defaultDuration: '2 Months', code: 'ANG', isCustom: false },
+  { id: 'course-10', name: 'HTML & CSS', category: 'Web & Software', defaultDuration: '6 Weeks', code: 'HTM', isCustom: false },
+  { id: 'course-11', name: 'PHP & MySQL', category: 'Web & Software', defaultDuration: '3 Months', code: 'PHP', isCustom: false },
+  { id: 'course-12', name: 'UI/UX Design', category: 'Design & Media', defaultDuration: '3 Months', code: 'UIX', isCustom: false },
+  { id: 'course-13', name: 'Web Development', category: 'Web & Software', defaultDuration: '4 Months', code: 'WEB', isCustom: false },
+  { id: 'course-14', name: 'Mobile App Development', category: 'Web & Software', defaultDuration: '4 Months', code: 'MOB', isCustom: false },
+  { id: 'course-15', name: 'Data Science', category: 'Data & AI', defaultDuration: '6 Months', code: 'DSC', isCustom: false },
+  { id: 'course-16', name: 'Machine Learning', category: 'Data & AI', defaultDuration: '4 Months', code: 'MLN', isCustom: false },
+  { id: 'course-17', name: 'Artificial Intelligence', category: 'Data & AI', defaultDuration: '6 Months', code: 'AIF', isCustom: false },
+  { id: 'course-18', name: 'Software Testing', category: 'Quality & Security', defaultDuration: '3 Months', code: 'SWT', isCustom: false },
+  { id: 'course-19', name: 'Data Analytics', category: 'Data & AI', defaultDuration: '3 Months', code: 'DAN', isCustom: false },
+  { id: 'course-20', name: 'SQL & Database Management', category: 'Data & AI', defaultDuration: '2 Months', code: 'SQL', isCustom: false },
+  { id: 'course-21', name: 'Digital Marketing', category: 'Design & Media', defaultDuration: '3 Months', code: 'DGM', isCustom: false },
+  { id: 'course-22', name: 'Graphic Design', category: 'Design & Media', defaultDuration: '3 Months', code: 'GRD', isCustom: false },
+  { id: 'course-23', name: 'Computer Basics', category: 'Foundations', defaultDuration: '6 Weeks', code: 'CMB', isCustom: false },
+  { id: 'course-24', name: 'MS Office', category: 'Foundations', defaultDuration: '2 Months', code: 'MSO', isCustom: false },
+  { id: 'course-25', name: 'Cybersecurity', category: 'Quality & Security', defaultDuration: '4 Months', code: 'CYB', isCustom: false },
+];
+
+export const COURSE_CATEGORIES = [
+  'All',
+  'Web & Software',
+  'Programming',
+  'Data & AI',
+  'Design & Media',
+  'Quality & Security',
+  'Foundations',
+  'Custom',
+];
+
+export const GRADE_OPTIONS = [
+  'A+ (Distinction)',
+  'A (Excellent)',
+  'B+ (Very Good)',
+  'B (Good)',
+  'Pass with Honors',
+  'Completed Successfully',
+];
